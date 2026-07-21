@@ -17,8 +17,7 @@ personal views and do not reflect my employer**.
 About me
 ========
 
-* Affiliation: **Univ. Grenoble Alpes, CNRS, IRD, Irstea, Météo
-  France, OSUG, FAME, 38000 Grenoble, France**
+* Affiliation: **Univ. Grenoble Alpes, CNRS, IRD, INRAE, Météo France, Alpes-OSUG, FAME, 38000 Grenoble, France**
 * Scientific activity: `ORCID 0000-0003-2539-6198
   <http://orcid.org/0000-0003-2539-6198>`_
 * Fulltext access to my scientific papers on `arXiv
